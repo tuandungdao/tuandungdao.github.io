@@ -1,0 +1,9 @@
+# Private source material (CV, LinkedIn export, original certificate photos)
+_private/
+*.pdf
+
+# Editor / OS
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
